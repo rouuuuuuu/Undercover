@@ -1,0 +1,210 @@
+.learn{
+    background-image:url(image/back.jpg); 
+    background-size: cover;
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+    }
+
+    .button{
+        position: absolute;
+        top: 87%;
+        left: 13%;
+    
+    }
+    .undercover{
+        background-image:url(image/undercoversvg\ [Recovered].jpg); 
+        background-size: cover;
+        min-height: 100vh;
+        background-repeat: no-repeat;
+        background-position: center;
+        position: relative;
+        }
+    .button1{
+        position: absolute;
+        top: 94%;
+        left: 62%;
+       
+    }.button2{
+        position: absolute;
+        top: 93%;
+        left: 45.5%;
+        
+    }.button3{
+        position: absolute;
+        top: 93%;
+        left: 30%;
+       
+    }
+    .button4{
+        position: absolute;
+        top: 7%;
+        left: 93.5%;
+       
+    }
+    .button5{
+        position: absolute;
+        top: -0.5%;
+        left: 93%;
+       
+    }
+    .button6{
+        position: absolute;
+        top: 0.75%;
+        left: 0%;
+       
+    }
+    .sett{
+        background-image:url(image/settings\ undercover-01.jpg); 
+        background-size: cover;
+        min-height: 100vh;
+        background-repeat: no-repeat;
+        background-position: center;
+        position: relative;
+        }
+        .button7{
+            position: absolute;
+            top: 63.5%;
+            left: 41.75%;
+           
+        }
+        
+        /* Style for the body with full-screen background */
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url(image/login\ undercover.jpg); /* Background image */
+            background-size: cover; /* Cover the entire viewport with the background image */
+            background-position: center; /* Center the background image */
+            font-family: 'Wide Latin', sans-serif; /* Apply Broadway font */
+        }
+
+        /* Style for the login box */
+        .login-box {
+            width: 400px; /* Adjusted width */
+            margin: 100px auto;
+            padding: 20px;
+            border: 1px solid #000000aa;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            background-color: #353a4269;
+            font-family: 'Wide Latin', sans-serif; /* Apply Broadway font */
+        }
+        .login-box h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #f9fae2; /* White color */
+        }
+        .login-box input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #f1eff7be;
+            border-radius: 3px;
+        }
+        .login-box input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 3px;
+            background-color: #0e0f38;
+            color: #f5f4e6;
+            cursor: pointer;
+            font-family: 'Broadway', sans-serif; /* Apply Broadway font */
+        }    
+             .or-text {
+                    text-align: center;
+                    margin: 20px 0;
+                    font-size: 20px;
+                    color: #f5f4e6;
+                }
+            .volume-control {
+                    position: absolute;
+                    top: 45.5%;
+                    left: 46%;
+                     ;
+                }
+        
+            .sound-control {
+                    position: absolute;
+                    top: 56.5%;
+                    left: 46%;
+                     ;
+                }
+        
+                /* Style for the volume slider */
+                input[type="range"] {
+                    -webkit-appearance: none; /* Removes default styling on WebKit browsers */
+                    width: 60%;
+                    height: 10px;
+                    background: #0e0f38;/* Change slider color */
+                    border-radius: 5px;
+                    outline: none;
+                    opacity: 0.7;
+                    -webkit-transition: .2s;
+                    transition: opacity .2s;
+                }
+        
+                input[type="range"]::-webkit-slider-thumb {
+                    -webkit-appearance: none; /* Removes default styling on WebKit browsers */
+                    appearance: none; /* Removes default styling on other browsers */
+                    width: 20px;
+                    height: 20px;
+                    background: #ffffff; /* Change thumb color to white */
+                    border-radius: 50%;
+                    cursor: pointer;
+                }
+        
+                input[type="range"]::-moz-range-thumb {
+                    width: 20px;
+                    height: 20px;
+                    background: #ffffff; /* Change thumb color to white */
+                    border-radius: 50%;
+                    cursor: pointer;
+                }
+          .game{
+            background-image:url(image/login\ undercover.jpg);
+            background-size: cover;
+             min-height: 100vh;
+        background-repeat: no-repeat;
+        background-position: center;
+        position: relative;
+          }
+          body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+
+        #chat-box {
+            width: 300px;
+            height: 200px;
+            overflow-y: auto;
+            border: 1px solid #ccc;
+            padding: 10px;
+            background-color: #a19ee896;
+            margin: 20px auto;
+        }
+
+        #message-input {
+            width: 250px;
+            padding: 8px;
+            border: 1px solid #a6a3c3;
+            border-radius: 50px;
+            margin-right: 600px;
+        }
+
+        #send-button {
+            padding: 8px 16px;
+            background-color:#0e0f38;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #send-button:hover {
+            background-color: #0056b3;
+        }

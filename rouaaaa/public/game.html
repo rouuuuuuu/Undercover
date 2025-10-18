@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Chat Box</title>
+    
+</head>
+<body>
+    <div id="chat-box"></div>
+    <input type="text" id="message-input" placeholder="Type your message...">
+    <button id="send-button">Send</button>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            var messageInput = document.getElementById("message-input");
+            var sendButton = document.getElementById("send-button");
+
+            // Event listener for sending messages when the send button is clicked
+            sendButton.addEventListener("click", function(event) {
+                event.preventDefault();
+                sendMessage();
+            });
+
+            // Event listener for sending messages when the Enter key is pressed
+            messageInput.addEventListener("keypress", function(event) {
+                if (event.key === "Enter") {
+                    event.preventDefault();
+                    sendMessage();
+                }
+            });
+
+            function sendMessage() {
+                var message = messageInput.value.trim();
+
+                if (message !== "") {
+                    var chatBox = document.getElementById("chat-box");
+                    var newMessage = document.createElement("div");
+                    newMessage.textContent = message;
+                    chatBox.appendChild(newMessage);
+                    messageInput.value = "";
+                    chatBox.scrollTop = chatBox.scrollHeight; // Auto-scroll to bottom
+                }
+            }
+        });
+    </script> <!-- Include the JavaScript code directly -->
+
+</body>
+
+</html>
+
+
+
+
+     
